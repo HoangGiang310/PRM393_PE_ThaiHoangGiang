@@ -1,0 +1,44 @@
+name: expense_tracker
+description: "Personal Expense Tracker - Flutter + Supabase (PRM393 Practical Exam)"
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.6
+
+  # Supabase (Auth, Database, Storage)
+  supabase_flutter: ^2.5.6
+
+  # State management
+  provider: ^6.1.2
+
+  # Image picking (receipt upload)
+  image_picker: ^1.1.2
+
+  # Formatting
+  intl: ^0.19.0
+
+  # Charts for reports (spending grouped by category)
+  fl_chart: ^0.68.0
+
+  # Env variables
+  flutter_dotenv: ^5.1.0
+
+  # UUID generation for local ids when needed
+  uuid: ^4.4.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - .env
